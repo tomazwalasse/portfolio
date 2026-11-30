@@ -5,10 +5,10 @@
       xmlns:dc="http://purl.org/dc/elements/1.1/" 
       version="2.0">
 <channel>
-<title>portfolio</title>
+<title>Tomaz, Walasse</title>
 <link>https://tomazwalasse.github.io/portfolio/</link>
 <atom:link href="https://tomazwalasse.github.io/portfolio/index.xml" rel="self" type="application/rss+xml"/>
-<description>A blog built with Quarto</description>
+<description>Portfólio de Data Science e Machine Learning | Forecasting e Finanças Quantitativas | Python, SQL, PySpark, Power BI</description>
 <generator>quarto-1.8.27</generator>
 <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
 <item>

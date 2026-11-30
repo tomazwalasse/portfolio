@@ -2,9 +2,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "portfolio",
+    "title": "Tomaz, Walasse",
     "section": "",
-    "text": "Post With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\nNov 29, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nNov 26, 2026\n\n\nTristan O’Malley\n\n\n\n\n\nNo matching items"
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\nNov 29, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nNov 26, 2026\n\n\nTristan O’Malley\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "posts/post-with-code/index.html",
@@ -25,6 +25,6 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this blog"
+    "text": "Uno finanças corporativas e ciência de dados. Como Analista de Custos Pleno em uma indústria multinacional, cuido de custos, orçamento e forecasting e uso Python, SQL e machine learning para projetar resultados, automatizar processos e apoiar decisões.\nO que faço hoje na Oregon Tool, onde cresci de estagiário a analista pleno:\n• Custeio e conciliação de custos de produção (materiais, custos diretos e indiretos) e conciliação contábil de estoques no SAP FI/CO, com Material Ledger. • Orçamento industrial, forecasting e análise orçado x realizado x projetado, com modelos de machine learning para refinar as projeções. • Análise de viabilidade de projetos de investimento. • Dashboards em Power BI (DAX) e relatórios analíticos em Excel. • Automações em Python, VBA e Power Automate que reduziram trabalho manual e foram premiadas internamente por inovação. • Auditoria interna de processos industriais, como inventários.\nAntes de custos, atuei em contas a pagar e em análise de crédito de clientes, com análise de demonstrações financeiras e rating de crédito.\nNo mestrado em Economia (PPGEcon/UFPR), pesquiso séries temporais e métodos de forecasting com modelos de IA aplicados a finanças e investimentos. A base veio da graduação em Ciências Econômicas na UFPR: econometria (séries temporais, dados em painel e inferência causal), estatística, otimização e finanças corporativas.\nComo trabalho: senso de dono, integridade e responsabilidade com as entregas, sempre em busca de ganhos de produtividade e de resultado.\nTecnologias: Python (pandas, NumPy, scikit-learn, statsmodels, Keras, SciPy, PySpark) · R (tidyverse, ggplot2, vars) · SQL (SQL Server) · Power BI e DAX · SAP FI/CO · Excel e VBA · Power Automate · Git\nEm estudo: C++, Databricks, Airflow, MLflow e Docker.\nGosto de trocar ideias sobre forecasting, finanças quantitativas, ciência de dados aplicada a finanças e controladoria orientada a dados."
   }
 ]
