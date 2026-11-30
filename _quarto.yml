@@ -2,16 +2,17 @@ project:
   type: website
 
 website:
-  description: "A blog built with Quarto"
+  description: "Portfólio de Data Science e Machine Learning | Forecasting e Finanças Quantitativas | Python, SQL, PySpark, Power BI"
   site-url: https://tomazwalasse.github.io/portfolio/
-  title: "portfolio"
+  title: "Tomaz, Walasse"
   navbar:
     right:
       - about.qmd
       - icon: github
-        href: https://github.com/
-      - icon: twitter
-        href: https://twitter.com
+        href: https://github.com/tomazwalasse/
+      - icon: linkedin
+        href: https://www.linkedin.com/in/walassetomaz/
+  page-footer: "Copyright 2026, Tomaz, Walasse" 
 format:
   html:
     theme:

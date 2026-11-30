@@ -1,19 +1,38 @@
 ---
 title: "About"
-image: profile.jpg
+image: profile.jpeg
 about:
   template: jolla
   links:
-    - icon: twitter
-      text: Twitter
-      href: https://twitter.com
     - icon: linkedin
       text: LinkedIn
-      href: https://linkedin.com
+      href: https://www.linkedin.com/in/walassetomaz/
     - icon: github
       text: Github
-      href: https://github.com
+      href: https://github.com/tomazwalasse/
 
 ---
 
-About this blog
+Uno finanças corporativas e ciência de dados. Como Analista de Custos Pleno em uma indústria multinacional, cuido de custos, orçamento e forecasting e uso Python, SQL e machine learning para projetar resultados, automatizar processos e apoiar decisões.
+
+O que faço hoje na Oregon Tool, onde cresci de estagiário a analista pleno:
+
+ • Custeio e conciliação de custos de produção (materiais, custos diretos e indiretos) e conciliação contábil de estoques no SAP FI/CO, com Material Ledger.
+ • Orçamento industrial, forecasting e análise orçado x realizado x projetado, com modelos de machine learning para refinar as projeções.
+ • Análise de viabilidade de projetos de investimento.
+ • Dashboards em Power BI (DAX) e relatórios analíticos em Excel.
+ • Automações em Python, VBA e Power Automate que reduziram trabalho manual e foram premiadas internamente por inovação.
+ • Auditoria interna de processos industriais, como inventários.
+
+Antes de custos, atuei em contas a pagar e em análise de crédito de clientes, com análise de demonstrações financeiras e rating de crédito.
+
+No mestrado em Economia (PPGEcon/UFPR), pesquiso séries temporais e métodos de forecasting com modelos de IA aplicados a finanças e investimentos. A base veio da graduação em Ciências Econômicas na UFPR: econometria (séries temporais, dados em painel e inferência causal), estatística, otimização e finanças corporativas.
+
+Como trabalho: senso de dono, integridade e responsabilidade com as entregas, sempre em busca de ganhos de produtividade e de resultado.
+
+Tecnologias:
+Python (pandas, NumPy, scikit-learn, statsmodels, Keras, SciPy, PySpark) · R (tidyverse, ggplot2, vars) · SQL (SQL Server) · Power BI e DAX · SAP FI/CO · Excel e VBA · Power Automate · Git
+
+Em estudo: C++, Databricks, Airflow, MLflow e Docker.
+
+Gosto de trocar ideias sobre forecasting, finanças quantitativas, ciência de dados aplicada a finanças e controladoria orientada a dados.
