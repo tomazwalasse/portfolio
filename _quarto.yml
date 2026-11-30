@@ -2,10 +2,12 @@ project:
   type: website
 
 website:
+  favicon: favicon.svg
   description: "Portfólio de Data Science e Machine Learning | Forecasting e Finanças Quantitativas | Python, SQL, PySpark, Power BI"
   site-url: https://tomazwalasse.github.io/portfolio/
-  title: "Tomaz, Walasse"
+  title: "Tomaz, Walasse | Portfólio"
   navbar:
+    background: primary
     right:
       - about.qmd
       - icon: github

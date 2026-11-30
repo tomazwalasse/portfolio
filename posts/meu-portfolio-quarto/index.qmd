@@ -1,0 +1,32 @@
+---
+title: "Meu Portfólio com Quarto"
+description: "Quem sou eu e por que utilizei o quarto na criação meu portfólio pessoal de Data Science e ML?"
+image: "thumbnail-dark.png"
+author: "Tomaz, Walasse"
+date: "2026-11-30"
+categories: [Portfólio, Quarto]
+---
+
+Neste primeiro artigo deste portfólio minha intenção é consersar com você caro leitor/recrutador sobre quem sou eu, os motivos pelos quais criei este portfólio e também explicar sobre o os motivos de ter escolhido o framework Quarto para isso. Vamos lá?
+
+## Tomaz, Walasse
+
+Meu nome é Walasse Mickael Frutuoso Tomaz, escrevo este blog como "Tomaz, Walasse" pois é um formato aproxiado de como revistas acadêmicas referenciam os autores de artigos, chamando-os primeiramente pelo sobrenome e ao final o nome e é literalmente apenas por isso. Sou economista formado e mestrando em economia pela UFPR. Tenho diversas áreas de interesse dentro da minha área mas durante esse período me especializei principalmente em métodos quantitativos aplicados, isto é, no jargão atual, em **engenharia/análise/ciência de dados**. No meu trabalho final da graduação (monografia) utilizei métodos de **regressão linear**, neste momento durante o mestrado estou utilizando para minha disertação estou utilizando modelos de **séries temporais**.
+
+Como experiência profissional minha enfase recai sobre finanças: FP&A, tesouraria (contas a pagar e receber), controladoria, etc. Atuando em empresas multinacionais por mais de 5 anos. Durante esses anos tive a oportunidade de utilizar destes conhecimentos para melhorar processos, principalmente utilizando **VBA, Python, Power BI e Power Automate** para **automatizar processos SAP** e também fazer **análise de dados financeiros e forecasting, testes de hipótese etc.**.
+
+Este é um breve resumo sobre quem sou eu. É claro que seria itediante falar absolutamente tudo sobre mim. Mais informações podem ser encontradas no meu [linkedin](https://www.linkedin.com/in/walassetomaz/).
+
+## Sobre o que é este portfólio
+
+Este portfólio tem como intuito demonstrar minhas habilidades em engenharia/análise/ciência de dados. Com projetos que sejam interessantes para carreira. Os temas vão variar de projetos praticos em problemas de negócios mas também teóricos para quando eu estiver aprendendo uma nova tecnologia afim de solidificar meus conhecimentos. Com isso pode-se esperar publicações sobre **estatística, econometria, inferência causal, séries temporais, machine learning, deep learning, big-data, SQL, Python, R, Scala, C++ em áreas de negócios, finanças quantitativas, economia etc**.
+
+## Portfólio com Quarto
+
+O Quarto é um framework open-source que foi desenvolvido para o apoio a publicações técnicas e cientificas, este framework permite com que possa ser criado um site sem se preocupar com tecnologias de frontend tais como HTML, CSS e JavaScript, bem como a parte de backend e banco de dados. Permitindo assim que o autor, no meu caso um economista, **se preocupe com o conteúdo** e não com a parte de desenvolvimento web.
+
+Claro, existem outras opçoes como Nest.js porém com a capacidade de gerar publicações através da conexão com o **Jupyter notebook** e integação nativa com Python e R são vantagens a serem consideradas, além de uma ampla documentação e comunidade.
+
+## Conclusão
+
+Em suma, este portfolio foi criado com um framework que ajuda o desenvolvimento de ciência e é isso que quero demonstrar aqui. Espero que goste do conteúdo aqui postado e que possamos entrar em contato e interagirmos. Até a próxima!
