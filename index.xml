@@ -5,54 +5,50 @@
       xmlns:dc="http://purl.org/dc/elements/1.1/" 
       version="2.0">
 <channel>
-<title>Tomaz, Walasse</title>
+<title>Tomaz, Walasse | Portfólio</title>
 <link>https://tomazwalasse.github.io/portfolio/</link>
 <atom:link href="https://tomazwalasse.github.io/portfolio/index.xml" rel="self" type="application/rss+xml"/>
 <description>Portfólio de Data Science e Machine Learning | Forecasting e Finanças Quantitativas | Python, SQL, PySpark, Power BI</description>
 <generator>quarto-1.8.27</generator>
-<lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
 <item>
-  <title>Post With Code</title>
-  <dc:creator>Harlow Malloc</dc:creator>
-  <link>https://tomazwalasse.github.io/portfolio/posts/post-with-code/</link>
+  <title>Meu Portfólio com Quarto</title>
+  <dc:creator>Tomaz, Walasse</dc:creator>
+  <link>https://tomazwalasse.github.io/portfolio/posts/meu-portfolio-quarto/</link>
   <description><![CDATA[ 
 
 
 
 
-
-<p>This is a post with executable code.</p>
-
-
-
- ]]></description>
-  <category>news</category>
-  <category>code</category>
-  <category>analysis</category>
-  <guid>https://tomazwalasse.github.io/portfolio/posts/post-with-code/</guid>
-  <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-  <media:content url="https://tomazwalasse.github.io/portfolio/posts/post-with-code/image.jpg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-  <title>Welcome To My Blog</title>
-  <dc:creator>Tristan O&#39;Malley</dc:creator>
-  <link>https://tomazwalasse.github.io/portfolio/posts/welcome/</link>
-  <description><![CDATA[ 
-
-
-
+<p>Neste primeiro artigo deste portfólio minha intenção é consersar com você caro leitor/recrutador sobre quem sou eu, os motivos pelos quais criei este portfólio e também explicar sobre o os motivos de ter escolhido o framework Quarto para isso. Vamos lá?</p>
+<section id="tomaz-walasse" class="level2">
+<h2 class="anchored" data-anchor-id="tomaz-walasse">Tomaz, Walasse</h2>
+<p>Meu nome é Walasse Mickael Frutuoso Tomaz, escrevo este blog como “Tomaz, Walasse” pois é um formato aproxiado de como revistas acadêmicas referenciam os autores de artigos, chamando-os primeiramente pelo sobrenome e ao final o nome e é literalmente apenas por isso. Sou economista formado e mestrando em economia pela UFPR. Tenho diversas áreas de interesse dentro da minha área mas durante esse período me especializei principalmente em métodos quantitativos aplicados, isto é, no jargão atual, em <strong>engenharia/análise/ciência de dados</strong>. No meu trabalho final da graduação (monografia) utilizei métodos de <strong>regressão linear</strong>, neste momento durante o mestrado estou utilizando para minha disertação estou utilizando modelos de <strong>séries temporais</strong>.</p>
+<p>Como experiência profissional minha enfase recai sobre finanças: FP&amp;A, tesouraria (contas a pagar e receber), controladoria, etc. Atuando em empresas multinacionais por mais de 5 anos. Durante esses anos tive a oportunidade de utilizar destes conhecimentos para melhorar processos, principalmente utilizando <strong>VBA, Python, Power BI e Power Automate</strong> para <strong>automatizar processos SAP</strong> e também fazer <strong>análise de dados financeiros e forecasting, testes de hipótese etc.</strong>.</p>
+<p>Este é um breve resumo sobre quem sou eu. É claro que seria itediante falar absolutamente tudo sobre mim. Mais informações podem ser encontradas no meu <a href="https://www.linkedin.com/in/walassetomaz/">linkedin</a>.</p>
+</section>
+<section id="sobre-o-que-é-este-portfólio" class="level2">
+<h2 class="anchored" data-anchor-id="sobre-o-que-é-este-portfólio">Sobre o que é este portfólio</h2>
+<p>Este portfólio tem como intuito demonstrar minhas habilidades em engenharia/análise/ciência de dados. Com projetos que sejam interessantes para carreira. Os temas vão variar de projetos praticos em problemas de negócios mas também teóricos para quando eu estiver aprendendo uma nova tecnologia afim de solidificar meus conhecimentos. Com isso pode-se esperar publicações sobre <strong>estatística, econometria, inferência causal, séries temporais, machine learning, deep learning, big-data, SQL, Python, R, Scala, C++ em áreas de negócios, finanças quantitativas, economia etc</strong>.</p>
+</section>
+<section id="portfólio-com-quarto" class="level2">
+<h2 class="anchored" data-anchor-id="portfólio-com-quarto">Portfólio com Quarto</h2>
+<p>O Quarto é um framework open-source que foi desenvolvido para o apoio a publicações técnicas e cientificas, este framework permite com que possa ser criado um site sem se preocupar com tecnologias de frontend tais como HTML, CSS e JavaScript, bem como a parte de backend e banco de dados. Permitindo assim que o autor, no meu caso um economista, <strong>se preocupe com o conteúdo</strong> e não com a parte de desenvolvimento web.</p>
+<p>Claro, existem outras opçoes como Nest.js porém com a capacidade de gerar publicações através da conexão com o <strong>Jupyter notebook</strong> e integação nativa com Python e R são vantagens a serem consideradas, além de uma ampla documentação e comunidade.</p>
+</section>
+<section id="conclusão" class="level2">
+<h2 class="anchored" data-anchor-id="conclusão">Conclusão</h2>
+<p>Em suma, este portfolio foi criado com um framework que ajuda o desenvolvimento de ciência e é isso que quero demonstrar aqui. Espero que goste do conteúdo aqui postado e que possamos entrar em contato e interagirmos. Até a próxima!</p>
 
 
-<p>This is the first post in a Quarto blog. Welcome!</p>
-<p><img src="https://tomazwalasse.github.io/portfolio/posts/welcome/thumbnail.jpg" class="img-fluid"></p>
-<p>Since this post doesn’t specify an explicit <code>image</code>, the first image in the post will be used in the listing page of posts.</p>
-
-
+</section>
 
  ]]></description>
-  <category>news</category>
-  <guid>https://tomazwalasse.github.io/portfolio/posts/welcome/</guid>
-  <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+  <category>Portfólio</category>
+  <category>Quarto</category>
+  <guid>https://tomazwalasse.github.io/portfolio/posts/meu-portfolio-quarto/</guid>
+  <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://tomazwalasse.github.io/portfolio/posts/meu-portfolio-quarto/thumbnail-dark.png" medium="image" type="image/png" height="81" width="144"/>
 </item>
 </channel>
 </rss>
