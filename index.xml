@@ -10,9 +10,9 @@
 <atom:link href="https://tomazwalasse.github.io/portfolio/index.xml" rel="self" type="application/rss+xml"/>
 <description>Portfólio de Data Science e Machine Learning | Forecasting e Finanças Quantitativas | Python, SQL, PySpark, Power BI</description>
 <generator>quarto-1.8.27</generator>
-<lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
 <item>
-  <title>Meu Portfólio com Quarto</title>
+  <title>Olá, mundo! Meu portfólio de Data Science e Finanças Quantitativas</title>
   <dc:creator>Tomaz, Walasse</dc:creator>
   <link>https://tomazwalasse.github.io/portfolio/posts/meu-portfolio-quarto/</link>
   <description><![CDATA[ 
@@ -20,25 +20,117 @@
 
 
 
-<p>Neste primeiro artigo deste portfólio minha intenção é consersar com você caro leitor/recrutador sobre quem sou eu, os motivos pelos quais criei este portfólio e também explicar sobre o os motivos de ter escolhido o framework Quarto para isso. Vamos lá?</p>
-<section id="tomaz-walasse" class="level2">
-<h2 class="anchored" data-anchor-id="tomaz-walasse">Tomaz, Walasse</h2>
-<p>Meu nome é Walasse Mickael Frutuoso Tomaz, escrevo este blog como “Tomaz, Walasse” pois é um formato aproxiado de como revistas acadêmicas referenciam os autores de artigos, chamando-os primeiramente pelo sobrenome e ao final o nome e é literalmente apenas por isso. Sou economista formado e mestrando em economia pela UFPR. Tenho diversas áreas de interesse dentro da minha área mas durante esse período me especializei principalmente em métodos quantitativos aplicados, isto é, no jargão atual, em <strong>engenharia/análise/ciência de dados</strong>. No meu trabalho final da graduação (monografia) utilizei métodos de <strong>regressão linear</strong>, neste momento durante o mestrado estou utilizando para minha disertação estou utilizando modelos de <strong>séries temporais</strong>.</p>
-<p>Como experiência profissional minha enfase recai sobre finanças: FP&amp;A, tesouraria (contas a pagar e receber), controladoria, etc. Atuando em empresas multinacionais por mais de 5 anos. Durante esses anos tive a oportunidade de utilizar destes conhecimentos para melhorar processos, principalmente utilizando <strong>VBA, Python, Power BI e Power Automate</strong> para <strong>automatizar processos SAP</strong> e também fazer <strong>análise de dados financeiros e forecasting, testes de hipótese etc.</strong>.</p>
-<p>Este é um breve resumo sobre quem sou eu. É claro que seria itediante falar absolutamente tudo sobre mim. Mais informações podem ser encontradas no meu <a href="https://www.linkedin.com/in/walassetomaz/">linkedin</a>.</p>
+<p>Seja bem-vindo ao meu portfólio!</p>
+<p>Neste primeiro artigo, quero compartilhar um pouco sobre minha trajetória acadêmica e profissional, explicar o que me motivou a criar este espaço e apresentar as razões pelas quais escolhi o <strong>Quarto</strong> como ferramenta para desenvolvê-lo.</p>
+<p>Mais do que reunir projetos, minha intenção é construir um espaço para explorar e compartilhar aplicações de <strong>ciência de dados, estatística, econometria, machine learning e finanças quantitativas</strong>, conectando fundamentos teóricos a problemas práticos.</p>
+<p>Mas, antes de falar sobre tecnologias e projetos, acho justo começar pelo começo: quem está escrevendo?</p>
+<section id="quem-é-tomaz-walasse" class="level2">
+<h2 class="anchored" data-anchor-id="quem-é-tomaz-walasse">Quem é “Tomaz, Walasse”?</h2>
+<p>Meu nome é <strong>Walasse Mickael Frutuoso Tomaz</strong>. Talvez você esteja se perguntando por que assino meus artigos como “Tomaz, Walasse”.</p>
+<p>A explicação é bastante simples: gosto do formato utilizado em referências bibliográficas acadêmicas, nas quais o sobrenome aparece antes do nome do autor. Não existe nenhuma razão especialmente elaborada por trás dessa escolha. Apenas achei interessante trazer um pouco do universo acadêmico para a identidade deste blog.</p>
+<p>Sou <strong>economista formado pela Universidade Federal do Paraná (UFPR)</strong> e atualmente curso o <strong>Mestrado Profissional em Economia na mesma instituição</strong>.</p>
+<p>Durante minha formação, desenvolvi um interesse especial pela aplicação de métodos quantitativos à análise de problemas econômicos e financeiros. Esse interesse me aproximou de áreas como estatística, econometria, programação e, naturalmente, ciência de dados.</p>
+<p>Na graduação, minha monografia envolveu a aplicação de métodos de regressão linear. Atualmente, no mestrado, minha pesquisa está concentrada em <strong>séries temporais e métodos de forecasting com modelos de inteligência artificial aplicados a finanças e investimentos</strong>.</p>
+<p>Ao longo dessa trajetória, percebi que muitas das ferramentas utilizadas na pesquisa econômica também fazem parte do universo da ciência de dados. Afinal, trabalhar com dados envolve muito mais do que desenvolver algoritmos: é necessário compreender o problema, formular hipóteses, escolher métodos adequados e interpretar resultados.</p>
+<p>É justamente essa combinação entre <strong>conhecimento de domínio, fundamentos quantitativos e programação</strong> que mais me interessa.</p>
+<section id="da-teoria-à-prática-minha-experiência-profissional" class="level3">
+<h3 class="anchored" data-anchor-id="da-teoria-à-prática-minha-experiência-profissional">Da teoria à prática: minha experiência profissional</h3>
+<p>Minha trajetória profissional está concentrada na área de <strong>finanças corporativas</strong>, com experiência em tesouraria, análise de crédito, controladoria, custos e planejamento financeiro.</p>
+<p>Atuo há mais de cinco anos na <strong>Oregon Tool</strong>, uma indústria multinacional, onde comecei como estagiário e atualmente trabalho como <strong>Analista de Custos Pleno</strong>.</p>
+<p>No dia a dia, participo de atividades relacionadas ao custeio industrial, orçamento, forecasting, análise de variações, avaliação de investimentos e conciliações contábeis no SAP.</p>
+<p>Entretanto, uma das partes mais interessantes da minha experiência profissional tem sido a oportunidade de aplicar programação e métodos quantitativos para melhorar processos e apoiar decisões.</p>
+<p>Entre as aplicações com as quais já trabalhei, destaco:</p>
+<ul>
+<li><strong>Automação de processos:</strong> desenvolvimento de soluções com Python, VBA e Power Automate para reduzir atividades manuais, integrar informações e aumentar a produtividade.</li>
+<li><strong>Análise e visualização de dados:</strong> construção de dashboards em Power BI, consultas SQL e análises financeiras para transformar dados operacionais em informações úteis para a tomada de decisão.</li>
+<li><strong>Forecasting e Machine Learning:</strong> aplicação de modelos estatísticos e algoritmos de aprendizado de máquina para aprimorar projeções financeiras e apoiar processos orçamentários.</li>
+<li><strong>Análise financeira:</strong> avaliação de investimentos, análise de demonstrações financeiras, indicadores de desempenho e modelos de classificação de risco de crédito.</li>
+</ul>
+<p>Alguns desses projetos de automação, inclusive, receberam reconhecimento interno por inovação.</p>
+<p>Essas experiências reforçaram uma percepção importante: <strong>a ciência de dados gera valor quando conseguimos transformar métodos quantitativos e conhecimento técnico em soluções para problemas concretos</strong>.</p>
+<p>É essa perspectiva que pretendo trazer para os projetos publicados aqui.</p>
+<p>Caso queira conhecer mais sobre minha trajetória, você também pode visitar meu <a href="https://www.linkedin.com/in/walassetomaz/">LinkedIn</a>.</p>
+</section>
 </section>
 <section id="sobre-o-que-é-este-portfólio" class="level2">
-<h2 class="anchored" data-anchor-id="sobre-o-que-é-este-portfólio">Sobre o que é este portfólio</h2>
-<p>Este portfólio tem como intuito demonstrar minhas habilidades em engenharia/análise/ciência de dados. Com projetos que sejam interessantes para carreira. Os temas vão variar de projetos praticos em problemas de negócios mas também teóricos para quando eu estiver aprendendo uma nova tecnologia afim de solidificar meus conhecimentos. Com isso pode-se esperar publicações sobre <strong>estatística, econometria, inferência causal, séries temporais, machine learning, deep learning, big-data, SQL, Python, R, Scala, C++ em áreas de negócios, finanças quantitativas, economia etc</strong>.</p>
+<h2 class="anchored" data-anchor-id="sobre-o-que-é-este-portfólio">Sobre o que é este portfólio?</h2>
+<p>A principal motivação para criar este portfólio é <strong>demonstrar, na prática, minhas habilidades em ciência de dados, machine learning e métodos quantitativos</strong>, especialmente em aplicações relacionadas à economia, finanças e problemas de negócios.</p>
+<p>Embora minha experiência profissional tenha se desenvolvido principalmente em finanças corporativas, meus interesses também abrangem áreas como engenharia de dados, modelagem estatística, inteligência artificial e finanças quantitativas.</p>
+<p>Por isso, este espaço terá projetos com diferentes níveis de complexidade e objetivos.</p>
+<p>Alguns serão voltados à resolução de problemas práticos, enquanto outros terão um caráter mais exploratório ou acadêmico, permitindo aprofundar conceitos, testar metodologias e aprender novas tecnologias.</p>
+<p>De maneira geral, pretendo organizar minhas publicações em alguns grandes temas.</p>
+<section id="estatística-econometria-e-inferência-causal" class="level3">
+<h3 class="anchored" data-anchor-id="estatística-econometria-e-inferência-causal">Estatística, Econometria e Inferência Causal</h3>
+<p>Aplicações de métodos estatísticos e econométricos para investigar relações entre variáveis, testar hipóteses e compreender fenômenos econômicos e financeiros.</p>
+<p>Isso inclui regressão linear, modelos de dados em painel, métodos de inferência causal e outras ferramentas de análise quantitativa.</p>
 </section>
-<section id="portfólio-com-quarto" class="level2">
-<h2 class="anchored" data-anchor-id="portfólio-com-quarto">Portfólio com Quarto</h2>
-<p>O Quarto é um framework open-source que foi desenvolvido para o apoio a publicações técnicas e cientificas, este framework permite com que possa ser criado um site sem se preocupar com tecnologias de frontend tais como HTML, CSS e JavaScript, bem como a parte de backend e banco de dados. Permitindo assim que o autor, no meu caso um economista, <strong>se preocupe com o conteúdo</strong> e não com a parte de desenvolvimento web.</p>
-<p>Claro, existem outras opçoes como Nest.js porém com a capacidade de gerar publicações através da conexão com o <strong>Jupyter notebook</strong> e integação nativa com Python e R são vantagens a serem consideradas, além de uma ampla documentação e comunidade.</p>
+<section id="séries-temporais-e-forecasting" class="level3">
+<h3 class="anchored" data-anchor-id="séries-temporais-e-forecasting">Séries Temporais e Forecasting</h3>
+<p>Desenvolvimento e comparação de modelos de previsão, desde abordagens econométricas tradicionais até algoritmos de machine learning e deep learning.</p>
+<p>Tenho particular interesse em aplicações relacionadas a mercados financeiros, investimentos, indicadores econômicos e planejamento empresarial.</p>
 </section>
-<section id="conclusão" class="level2">
-<h2 class="anchored" data-anchor-id="conclusão">Conclusão</h2>
-<p>Em suma, este portfolio foi criado com um framework que ajuda o desenvolvimento de ciência e é isso que quero demonstrar aqui. Espero que goste do conteúdo aqui postado e que possamos entrar em contato e interagirmos. Até a próxima!</p>
+<section id="machine-learning-e-inteligência-artificial" class="level3">
+<h3 class="anchored" data-anchor-id="machine-learning-e-inteligência-artificial">Machine Learning e Inteligência Artificial</h3>
+<p>Exploração de algoritmos de aprendizado supervisionado e não supervisionado, redes neurais, otimização de hiperparâmetros, avaliação de modelos e aplicações práticas de inteligência artificial.</p>
+<p>Mais do que simplesmente treinar modelos, quero discutir suas hipóteses, limitações, métricas de avaliação e capacidade de generalização.</p>
+</section>
+<section id="engenharia-e-análise-de-dados" class="level3">
+<h3 class="anchored" data-anchor-id="engenharia-e-análise-de-dados">Engenharia e Análise de Dados</h3>
+<p>Projetos envolvendo coleta, tratamento, transformação, armazenamento e análise de dados, utilizando ferramentas como Python, SQL, R e tecnologias de processamento distribuído.</p>
+<p>Também pretendo explorar ferramentas e práticas relacionadas a pipelines de dados, automação e MLOps.</p>
+</section>
+<section id="finanças-quantitativas-e-economia" class="level3">
+<h3 class="anchored" data-anchor-id="finanças-quantitativas-e-economia">Finanças Quantitativas e Economia</h3>
+<p>Aplicações de programação, estatística e modelagem matemática a problemas financeiros e econômicos.</p>
+<p>Entre os temas de interesse estão análise de risco, previsão de retornos e volatilidade, avaliação de investimentos, otimização de portfólios e modelagem de indicadores econômicos.</p>
+<p>Naturalmente, essa lista não é definitiva. Conforme novos interesses e desafios surgirem, outros assuntos poderão aparecer por aqui.</p>
+<p><strong>Meu objetivo não é apenas apresentar resultados, mas também compartilhar o processo de investigação:</strong> desde a definição do problema e a preparação dos dados até a escolha dos métodos, a avaliação dos resultados e suas possíveis aplicações.</p>
+<p>Sempre que possível, os projetos terão códigos, explicações metodológicas e referências para que outras pessoas possam reproduzir os experimentos ou aprofundar os estudos.</p>
+</section>
+</section>
+<section id="por-que-escolhi-o-quarto-para-desenvolver-este-portfólio" class="level2">
+<h2 class="anchored" data-anchor-id="por-que-escolhi-o-quarto-para-desenvolver-este-portfólio">Por que escolhi o Quarto para desenvolver este portfólio?</h2>
+<p>Uma vez definido o propósito do portfólio, surgiu uma questão bastante prática: qual seria a melhor ferramenta para publicar meus projetos?</p>
+<p>Existem diversas alternativas para desenvolver sites e blogs, desde plataformas prontas até frameworks de desenvolvimento web.</p>
+<p>Entretanto, eu buscava uma solução que atendesse a três requisitos:</p>
+<ol type="1">
+<li>Permitir a publicação de conteúdos técnicos com códigos, equações matemáticas, gráficos e análises.</li>
+<li>Oferecer integração com as linguagens e ferramentas que utilizo, principalmente Python e R.</li>
+<li>Evitar que eu precisasse dedicar grande parte do tempo ao desenvolvimento e à manutenção de uma aplicação web.</li>
+</ol>
+<p>Foi nesse contexto que escolhi o <strong>Quarto</strong>.</p>
+<section id="o-que-é-o-quarto" class="level3">
+<h3 class="anchored" data-anchor-id="o-que-é-o-quarto">O que é o Quarto?</h3>
+<p>O <a href="https://quarto.org/">Quarto</a> é um sistema de publicação científica e técnica de código aberto, desenvolvido para facilitar a criação de documentos, artigos, apresentações, livros e websites.</p>
+<p>Uma de suas principais características é a possibilidade de combinar <strong>texto, código executável, equações matemáticas, tabelas e visualizações</strong> em um mesmo documento.</p>
+<p>Para quem trabalha com ciência de dados, isso representa uma vantagem importante.</p>
+<p>Em vez de desenvolver uma página web separadamente para apresentar cada análise, é possível integrar a explicação metodológica, o código utilizado e os resultados em uma publicação organizada e reproduzível.</p>
+<p>O Quarto também oferece integração com ferramentas como <strong>Jupyter Notebook</strong>, além de suporte a linguagens como Python e R.</p>
+<p>Na prática, isso permite transformar análises computacionais em artigos técnicos sem precisar construir toda a infraestrutura de um site do zero.</p>
+</section>
+<section id="por-que-não-utilizar-um-framework-tradicional-de-desenvolvimento-web" class="level3">
+<h3 class="anchored" data-anchor-id="por-que-não-utilizar-um-framework-tradicional-de-desenvolvimento-web">Por que não utilizar um framework tradicional de desenvolvimento web?</h3>
+<p>Ferramentas como Next.js oferecem grande flexibilidade para construir aplicações web modernas e personalizadas.</p>
+<p>Entretanto, essa flexibilidade também pode exigir conhecimentos adicionais de desenvolvimento frontend, gerenciamento de dependências, componentes e infraestrutura.</p>
+<p>Nada disso é necessariamente um problema. Na verdade, são conhecimentos bastante interessantes.</p>
+<p>Mas meu objetivo principal neste momento não é me especializar em desenvolvimento web.</p>
+<p><strong>Quero dedicar a maior parte do meu tempo à análise de dados, à modelagem quantitativa e à produção de conteúdo técnico.</strong></p>
+<p>Nesse sentido, o Quarto oferece um equilíbrio interessante entre personalização, simplicidade e funcionalidades voltadas à publicação científica.</p>
+<p>Além disso, a possibilidade de utilizar Markdown, integrar notebooks e manter o conteúdo versionado com Git torna o processo de publicação bastante conveniente.</p>
+<p>Isso não significa que o Quarto seja a melhor ferramenta para qualquer tipo de website. Para aplicações que exigem interatividade complexa, autenticação de usuários ou funcionalidades dinâmicas, outras tecnologias podem ser mais adequadas.</p>
+<p>Mas, para um portfólio técnico baseado em artigos, análises e projetos reproduzíveis, considero uma excelente escolha.</p>
+</section>
+</section>
+<section id="considerações-finais" class="level2">
+<h2 class="anchored" data-anchor-id="considerações-finais">Considerações finais</h2>
+<p>Este portfólio nasce da convergência entre três áreas que fazem parte da minha trajetória: <strong>Economia, Finanças e Ciência de Dados</strong>.</p>
+<p>Minha intenção é utilizar este espaço para compartilhar projetos, documentar aprendizados e explorar problemas que considero interessantes, tanto do ponto de vista acadêmico quanto profissional.</p>
+<p>Também espero que os conteúdos publicados aqui sejam úteis para estudantes, pesquisadores e profissionais interessados em métodos quantitativos e suas aplicações.</p>
+<p>Não pretendo apresentar cada projeto como uma solução definitiva. Pelo contrário, acredito que uma parte importante do trabalho científico está justamente em questionar hipóteses, reconhecer limitações e buscar maneiras melhores de resolver problemas.</p>
+<p>Por isso, críticas, sugestões e discussões serão sempre bem-vindas.</p>
+<p>Se você trabalha com ciência de dados, machine learning, economia ou finanças quantitativas, será um prazer trocar ideias.</p>
+<p>Você pode entrar em contato comigo pelo <a href="https://www.linkedin.com/in/walassetomaz/">LinkedIn</a> ou acompanhar meus projetos no <a href="https://github.com/tomazwalasse/">GitHub</a>.</p>
+<p><strong>Obrigado pela visita e até o próximo artigo!</strong></p>
 
 
 </section>
@@ -46,8 +138,9 @@
  ]]></description>
   <category>Portfólio</category>
   <category>Quarto</category>
+  <category>Data Science</category>
   <guid>https://tomazwalasse.github.io/portfolio/posts/meu-portfolio-quarto/</guid>
-  <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+  <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://tomazwalasse.github.io/portfolio/posts/meu-portfolio-quarto/thumbnail-dark.png" medium="image" type="image/png" height="81" width="144"/>
 </item>
 </channel>
