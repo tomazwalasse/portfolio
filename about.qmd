@@ -1,6 +1,6 @@
 ---
 title: "About"
-image: profile.jpeg
+image: tomazwalasse.png
 about:
   template: jolla
   links:
