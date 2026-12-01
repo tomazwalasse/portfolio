@@ -1,5 +1,5 @@
 ---
-title: "About"
+title: "Sobre mim"
 image: tomazwalasse.png
 about:
   template: jolla
@@ -8,31 +8,52 @@ about:
       text: LinkedIn
       href: https://www.linkedin.com/in/walassetomaz/
     - icon: github
-      text: Github
+      text: GitHub
       href: https://github.com/tomazwalasse/
-
 ---
 
-Uno finanças corporativas e ciência de dados. Como Analista de Custos Pleno em uma indústria multinacional, cuido de custos, orçamento e forecasting e uso Python, SQL e machine learning para projetar resultados, automatizar processos e apoiar decisões.
+Sou **Walasse Mickael Frutuoso Tomaz**, economista pela Universidade Federal do Paraná (UFPR), mestrando em Economia e profissional de finanças corporativas com foco em **ciência de dados, machine learning e finanças quantitativas**.
 
-O que faço hoje na Oregon Tool, onde cresci de estagiário a analista pleno:
+Gosto de trabalhar na interseção entre **conhecimento financeiro, métodos quantitativos e programação**. Meu objetivo é transformar dados em análises, previsões e soluções que apoiem decisões e gerem resultados concretos.
 
- • Custeio e conciliação de custos de produção (materiais, custos diretos e indiretos) e conciliação contábil de estoques no SAP FI/CO, com Material Ledger.
- • Orçamento industrial, forecasting e análise orçado x realizado x projetado, com modelos de machine learning para refinar as projeções.
- • Análise de viabilidade de projetos de investimento.
- • Dashboards em Power BI (DAX) e relatórios analíticos em Excel.
- • Automações em Python, VBA e Power Automate que reduziram trabalho manual e foram premiadas internamente por inovação.
- • Auditoria interna de processos industriais, como inventários.
+## Experiência profissional
 
-Antes de custos, atuei em contas a pagar e em análise de crédito de clientes, com análise de demonstrações financeiras e rating de crédito.
+Atuo na **Oregon Tool**, indústria multinacional em que construí minha trajetória de estagiário a **Analista de Custos Pleno**. Hoje, minhas atividades combinam controladoria industrial, planejamento financeiro e análise de dados:
 
-No mestrado em Economia (PPGEcon/UFPR), pesquiso séries temporais e métodos de forecasting com modelos de IA aplicados a finanças e investimentos. A base veio da graduação em Ciências Econômicas na UFPR: econometria (séries temporais, dados em painel e inferência causal), estatística, otimização e finanças corporativas.
+- **Custos e controladoria:** custeio de materiais, custos diretos e indiretos, conciliação contábil de estoques e utilização do **SAP FI/CO e Material Ledger**.
+- **Planejamento e previsão:** orçamento industrial, análise **orçado × realizado × projetado** e aplicação de modelos de **machine learning** para aprimorar o forecasting.
+- **Decisões de investimento:** análises de viabilidade econômico-financeira de projetos.
+- **Business intelligence:** dashboards em **Power BI (DAX)**, relatórios analíticos em Excel e consultas a dados com SQL.
+- **Automação:** soluções em **Python, VBA e Power Automate** para reduzir tarefas manuais e melhorar processos, incluindo iniciativas reconhecidas internamente por inovação.
+- **Controles internos:** apoio a auditorias de processos industriais, incluindo inventários.
 
-Como trabalho: senso de dono, integridade e responsabilidade com as entregas, sempre em busca de ganhos de produtividade e de resultado.
+Antes de atuar em custos, trabalhei com **contas a pagar e análise de crédito**, incluindo avaliação de demonstrações financeiras e classificação de risco de clientes.
 
-Tecnologias:
-Python (pandas, NumPy, scikit-learn, statsmodels, Keras, SciPy, PySpark) · R (tidyverse, ggplot2, vars) · SQL (SQL Server) · Power BI e DAX · SAP FI/CO · Excel e VBA · Power Automate · Git
+Essa experiência me ensinou que um bom modelo não se resume a métricas estatísticas: ele também precisa responder a uma pergunta relevante e fazer sentido no contexto do negócio.
 
-Em estudo: C++, Databricks, Airflow, MLflow e Docker.
+## Formação e interesses de pesquisa
 
-Gosto de trocar ideias sobre forecasting, finanças quantitativas, ciência de dados aplicada a finanças e controladoria orientada a dados.
+Sou bacharel em **Ciências Econômicas pela UFPR** e atualmente curso o **Mestrado Profissional em Economia (PPGEcon/UFPR)**. Minha pesquisa se concentra em **séries temporais e métodos de forecasting com inteligência artificial aplicados a finanças e investimentos**.
+
+Minha formação reúne econometria, estatística, inferência causal, otimização e finanças corporativas. Tenho especial interesse em combinar essas bases com métodos modernos de aprendizado de máquina para estudar problemas econômicos e financeiros.
+
+## Ferramentas e tecnologias
+
+- **Programação e análise de dados:** Python (pandas, NumPy, SciPy, statsmodels, scikit-learn, Keras e PySpark), R (tidyverse, ggplot2 e vars) e SQL (SQL Server).
+- **Visualização e finanças corporativas:** Power BI, DAX, Excel, VBA e SAP FI/CO.
+- **Automação e desenvolvimento:** Power Automate e Git.
+- **Em estudo:** C++, Databricks, Airflow, MLflow e Docker.
+
+## Sobre este portfólio
+
+Criei este espaço para **demonstrar minhas habilidades por meio de projetos reproduzíveis**, compartilhar aprendizados e explorar aplicações de ciência de dados em **finanças, economia e problemas de negócios**.
+
+Aqui você encontrará conteúdos sobre **estatística, econometria, inferência causal, séries temporais, forecasting, machine learning, engenharia de dados e finanças quantitativas**. Quero ir além do resultado final: discutir hipóteses, escolhas metodológicas, limitações e o que cada análise pode nos ensinar.
+
+Busco oportunidades e colaborações que me permitam aprofundar minha atuação em **dados e finanças quantitativas**, unindo rigor analítico e aplicação prática.
+
+## Vamos conversar?
+
+Valorizo **integridade, responsabilidade e senso de dono**, com atenção à qualidade das entregas e à melhoria contínua. Gosto de trocar ideias sobre forecasting, investimentos, ciência de dados aplicada a finanças e controladoria orientada a dados.
+
+Se algum projeto despertar seu interesse, será um prazer conversar. Você pode me encontrar no [LinkedIn](https://www.linkedin.com/in/walassetomaz/) e acompanhar meus códigos no [GitHub](https://github.com/tomazwalasse/).
